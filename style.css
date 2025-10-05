@@ -1,0 +1,51 @@
+body{
+    background-color: darkgray;
+}
+.header{
+    display: flex;
+    background-color: aquamarine;
+    justify-content: center;
+}
+.logo{
+    width: 100px;
+    border-radius: 60%;
+    border-style: groove;
+    border-width: 6px
+}
+.title{
+    font-family: sans-serif;
+    font-style: initial;
+    padding: 10px;
+    padding-top: 15px;
+}
+.content{
+    font-family: sans-serif;
+    font-style: initial;
+    padding: 15px;
+    text-align: justify;
+    text-align: center;
+}
+h2{
+    color: brown;
+    text-align: center;
+    padding-top: 20px;
+}
+.content p{
+    font-weight: 600;
+    font-size: 16px;
+}
+.Favorite{
+    background-color: lightgreen;
+    padding-bottom: 20px;
+}
+img{
+    max-height: 500px;  
+}
+.movies{
+    display: flex;
+    justify-content: space-around;
+}
+.anime{
+    display: flex;
+    justify-content: space-around;
+}
